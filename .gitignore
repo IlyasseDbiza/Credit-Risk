@@ -1,0 +1,22 @@
+# Model files (too large for GitHub — generate locally by running the train_*.py scripts)
+*.pkl
+
+# Generated datasets
+dataset_with_id.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+env/
+
+# Node
+credit-ui/node_modules/
+credit-ui/build/
+
+# OS
+.DS_Store
+Thumbs.db
